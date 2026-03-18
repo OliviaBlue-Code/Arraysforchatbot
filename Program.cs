@@ -86,7 +86,7 @@ namespace Arraysforchatbot
                 break;
             }
 
-            WriteLine($"Hello {name}, How can I help you?");
+            WriteLine($"Hello {name}, What do you want?");
         }
     }
         }
